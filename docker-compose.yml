@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  agentic-ai:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=your_openai_api_key_here
+    volumes:
+      - .:/app
+    restart: unless-stopped
